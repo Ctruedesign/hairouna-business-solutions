@@ -1,40 +1,48 @@
 {
-  "checkedAt": "2026-11-01T17:46:00.903Z",
-  "attemptedAt": "2026-11-01T17:46:00.903Z",
+  "checkedAt": "2026-12-02T10:25:35.698Z",
+  "attemptedAt": "2026-12-02T10:25:35.698Z",
   "status": "ok",
   "sources": [
     {
       "id": "individuals",
       "label": "Individuals",
-      "checkedAt": "2026-11-01T17:46:00.903Z",
+      "checkedAt": "2026-12-02T10:25:35.698Z",
       "status": "ok"
     },
     {
       "id": "businesses",
       "label": "Businesses",
-      "checkedAt": "2026-11-01T17:46:00.903Z",
+      "checkedAt": "2026-12-02T10:25:35.698Z",
       "status": "ok"
     },
     {
       "id": "gst-hst",
       "label": "GST/HST",
-      "checkedAt": "2026-11-01T17:46:00.903Z",
+      "checkedAt": "2026-12-02T10:25:35.698Z",
       "status": "ok"
     },
     {
       "id": "news",
       "label": "Tax tips & alerts",
-      "checkedAt": "2026-11-01T17:46:00.903Z",
+      "checkedAt": "2026-12-02T10:25:35.698Z",
       "status": "ok"
     },
     {
       "id": "announcements",
       "label": "CRA announcements",
-      "checkedAt": "2026-11-01T17:46:00.903Z",
+      "checkedAt": "2026-12-02T10:25:35.698Z",
       "status": "ok"
     }
   ],
   "items": [
+    {
+      "title": "CRA – PSAC-UTE collective bargaining update",
+      "url": "https://www.canada.ca/en/revenue-agency/news/2026/11/cra--psac-ute-collective-bargaining-update.html",
+      "publishedAt": "2026-11-26T14:55:00.000Z",
+      "categories": [
+        "announcements"
+      ]
+    },
     {
       "title": "Don’t wait until tax time to take action in your CRA account",
       "url": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2026/do-not-wait-until-tax-time-to-take-action-in-your-cra-account.html",
@@ -346,15 +354,7 @@
       "categories": [
         "announcements"
       ]
-    },
-    {
-      "title": "Contact centre accuracy and service representatives training",
-      "url": "https://www.canada.ca/en/revenue-agency/news/2025/11/contact-centre-accuracy-and-service-representatives-training.html",
-      "publishedAt": "2025-11-18T20:20:00.000Z",
-      "categories": [
-        "announcements"
-      ]
     }
   ],
-  "nextCheckAt": "2026-12-01T12:00:00.000Z"
+  "nextCheckAt": "2027-01-01T12:00:00.000Z"
 }
